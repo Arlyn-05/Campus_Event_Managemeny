@@ -1,0 +1,36 @@
+student_name,roll_number,department,college_name,events_registered,events_attended
+Aarav Sharma,20233030,ECE,IIT Bangalore,4,4
+Riya Kapoor,20235075,Civil,Pune University,4,4
+Vivaan Iyer,20235044,ECE,Pune University,4,3
+Ananya Rao,20231045,CSE,MIT Technology Institute,3,3
+Krishna Menon,20231093,ECE,MIT Technology Institute,3,3
+Saanvi Gupta,20232072,CSE,Delhi University,3,3
+Aditya Singh,20232090,Civil,Delhi University,3,3
+Ishaan Reddy,20233061,ECE,IIT Bangalore,3,3
+Meera Joshi,20232075,Mech,Delhi University,3,2
+Dhruv Nair,20233006,IT,IIT Bangalore,3,2
+Tanya Sharma,20233016,Civil,IIT Bangalore,3,2
+Kabir Malhotra,20233041,Civil,IIT Bangalore,3,2
+Anika Verma,20233096,ECE,IIT Bangalore,3,2
+Rohan Chatterjee,20234013,ECE,Anna University,3,2
+Siddharth Bhat,20234031,Civil,Anna University,3,2
+Parth Agarwal,20235046,ECE,Pune University,3,2
+Ishita Pandey,20235052,Mech,Pune University,3,2
+Nishant Kapoor,20235081,ECE,Pune University,3,2
+Aditi Ramesh,20231029,Civil,MIT Technology Institute,2,2
+Devansh Joshi,20231050,CSE,MIT Technology Institute,2,2
+Rhea Nair,20231053,Mech,MIT Technology Institute,2,2
+Aarohi Singh,20231068,CSE,MIT Technology Institute,2,2
+Reyansh Iyer,20231082,Civil,MIT Technology Institute,2,2
+Anshika Rao,20231087,IT,MIT Technology Institute,2,2
+Karan Mehta,20232022,Civil,Delhi University,2,2
+Naina Verma,20232070,ECE,Delhi University,2,2
+Yash Raj,20233036,IT,IIT Bangalore,2,2
+Ridhima Gupta,20233048,IT,IIT Bangalore,2,2
+Veer Malhotra,20233057,Civil,IIT Bangalore,2,2
+Inaaya Reddy,20233068,ECE,IIT Bangalore,2,2
+Arjun Sharma,20233078,Civil,IIT Bangalore,2,2
+Simran Joshi,20233080,ECE,IIT Bangalore,2,2
+Vivaan Choudhary,20233092,Mech,IIT Bangalore,2,2
+Aarav Verma,20233097,ECE,IIT Bangalore,2,2
+Ananya Singh,20234003,CSE,Anna University,2,2

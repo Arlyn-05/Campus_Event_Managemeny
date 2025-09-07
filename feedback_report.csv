@@ -1,0 +1,21 @@
+event_name,event_type,college_name,total_feedback,average_rating
+Mobile Dev Tech Talk,Fest,Pune University,13,4.69
+Data Science Seminar,Seminar,Anna University,6,4.67
+AI/ML Fest,Workshop,MIT Technology Institute,12,4.58
+Cybersecurity Hackathon,Hackathon,Anna University,7,4.57
+AI/ML Hackathon,Seminar,IIT Bangalore,6,4.5
+AI/ML Tech Talk,Tech Talk,MIT Technology Institute,11,4.45
+Mobile Dev Seminar,Hackathon,MIT Technology Institute,21,4.43
+AI/ML Workshop,Fest,MIT Technology Institute,16,4.38
+Data Science Fest,Tech Talk,Anna University,12,4.33
+Data Science Tech Talk,Fest,Pune University,13,4.31
+Cybersecurity Seminar,Seminar,IIT Bangalore,10,4.3
+Mobile Dev Fest,Seminar,Delhi University,17,4.29
+Mobile Dev Fest,Hackathon,IIT Bangalore,11,4.27
+AI/ML Workshop,Tech Talk,Delhi University,20,4.25
+Data Science Hackathon,Fest,IIT Bangalore,12,4.25
+Web Dev Seminar,Hackathon,Delhi University,10,4.2
+AI/ML Hackathon,Hackathon,Pune University,11,4.18
+Web Dev Workshop,Hackathon,Pune University,6,4.17
+Mobile Dev Tech Talk,Hackathon,Anna University,8,4.13
+Data Science Workshop,Seminar,Delhi University,15,4.07

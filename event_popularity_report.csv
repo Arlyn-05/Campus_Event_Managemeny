@@ -1,0 +1,21 @@
+event_name,event_type,college_name,total_registrations,max_capacity,fill_percentage
+Mobile Dev Fest,Seminar,Delhi University,28,189,14.81
+Mobile Dev Seminar,Hackathon,MIT Technology Institute,27,135,20.0
+AI/ML Workshop,Tech Talk,Delhi University,25,124,20.16
+Data Science Workshop,Seminar,Delhi University,24,196,12.24
+Data Science Hackathon,Fest,IIT Bangalore,23,87,26.44
+Mobile Dev Tech Talk,Fest,Pune University,23,194,11.86
+AI/ML Workshop,Fest,MIT Technology Institute,22,74,29.73
+AI/ML Tech Talk,Tech Talk,MIT Technology Institute,22,66,33.33
+Data Science Tech Talk,Fest,Pune University,22,100,22.0
+AI/ML Fest,Workshop,MIT Technology Institute,21,153,13.73
+Mobile Dev Fest,Hackathon,IIT Bangalore,21,81,25.93
+AI/ML Hackathon,Seminar,IIT Bangalore,19,157,12.1
+AI/ML Hackathon,Hackathon,Pune University,17,85,20.0
+Cybersecurity Seminar,Seminar,IIT Bangalore,16,126,12.7
+Data Science Seminar,Seminar,Anna University,16,112,14.29
+Web Dev Seminar,Hackathon,Delhi University,14,198,7.07
+Web Dev Workshop,Hackathon,Pune University,14,150,9.33
+Mobile Dev Tech Talk,Hackathon,Anna University,13,123,10.57
+Data Science Fest,Tech Talk,Anna University,13,177,7.34
+Cybersecurity Hackathon,Hackathon,Anna University,13,151,8.61
